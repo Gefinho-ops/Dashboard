@@ -1,0 +1,35 @@
+[
+  {
+    "nome": "KNCR11",
+    "posicao": 4500.26,
+    "proventos": 458.75,
+    "variacao": 2.75,
+    "variacaoReal": 125.07,
+    "total": 575.82,
+    "justPrice": 51.26,
+    "myPrice": 35.55,
+    "yoc": 12.15
+  },
+  {
+    "nome": "GARE11",
+    "posicao": 6200.26,
+    "proventos": 812.75,
+    "variacao": 12.75,
+    "variacaoReal": 663.58,
+    "total": 1549.82,
+    "justPrice": 95.28,
+    "myPrice": 77.55,
+    "yoc": 10.15
+  },
+  {
+    "nome": "XPML11",
+    "posicao": 3700.26,
+    "proventos": 258.75,
+    "variacao": 7.51,
+    "variacaoReal": 432.07,
+    "total": 692.82,
+    "justPrice": 78.26,
+    "myPrice": 39.85,
+    "yoc": 9.78
+  }
+]

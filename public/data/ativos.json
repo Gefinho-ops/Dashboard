@@ -1,0 +1,26 @@
+[
+  {
+    "nome": "Ações",
+    "rotulo": "Acoes",
+    "posicao": 67000.25,
+    "variacao": 12.35,
+    "variacaoReal": 6923.75,
+    "proventos": 542.19
+  },
+  {
+    "nome": "FII",
+    "rotulo": "FII",
+    "posicao": 65000.15,
+    "variacao": 2.51,
+    "variacaoReal": 1025.09,
+    "proventos": 1747.23
+  },
+  {
+    "nome": "Stocks",
+    "rotulo": "Stocks",
+    "posicao": 7230.05,
+    "variacao": 5.12,
+    "variacaoReal": 2847.64,
+    "proventos": 235.28
+  }
+]

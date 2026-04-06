@@ -1,0 +1,29 @@
+[
+  {
+    "data_lancamento": "12/01/2026",
+    "tipo_ativo": "FII",
+    "ativo": "KNCR11",
+    "quantidade": 12,
+    "preco_ativo": 101.37,
+    "operacao": "compra",
+    "total_operacao": 1216.44
+  },
+  {
+    "data_lancamento": "19/01/2026",
+    "tipo_ativo": "Ação",
+    "ativo": "PETR4",
+    "quantidade": 3,
+    "preco_ativo": 31.5,
+    "operacao": "compra",
+    "total_operacao": 94.5
+  },
+  {
+    "data_lancamento": "03/03/2026",
+    "tipo_ativo": "Stock",
+    "ativo": "VZ",
+    "quantidade": 1,
+    "preco_ativo": 57.0,
+    "operacao": "venda",
+    "total_operacao": 57.0
+  }
+]

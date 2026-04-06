@@ -1,0 +1,56 @@
+[
+  {
+    "mes": "Janeiro",
+    "total_mes": 1250.5,
+    "proventos": [
+      {
+        "pagador": "Petrobras",
+        "ticker": "PETR4",
+        "valor": 450.0,
+        "data": "2026-01-15"
+      },
+      {
+        "pagador": "BB Seguridade",
+        "ticker": "BBSE3",
+        "valor": 800.5,
+        "data": "2026-01-20"
+      }
+    ]
+  },
+  {
+    "mes": "Fevereiro",
+    "total_mes": 920.0,
+    "proventos": [
+      {
+        "pagador": "Taesa",
+        "ticker": "TAEE11",
+        "valor": 920.0,
+        "data": "2026-02-10"
+      }
+    ]
+  },
+  {
+    "mes": "Março",
+    "total_mes": 320.0,
+    "proventos": [
+      {
+        "pagador": "Vale",
+        "ticker": "VALE3",
+        "valor": 320.0,
+        "data": "2026-03-09"
+      }
+    ]
+  },
+  {
+    "mes": "Abril",
+    "total_mes": 55.3,
+    "proventos": [
+      {
+        "pagador": "Caixa Seguridade",
+        "ticker": "CXSE3",
+        "valor": 55.3,
+        "data": "2026-04-17"
+      }
+    ]
+  }
+]

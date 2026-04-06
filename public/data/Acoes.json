@@ -1,0 +1,93 @@
+[
+  {
+    "imagem": "/logos/bbse3.png",
+    "alt": "logo de bbse3",
+    "nome": "BBSE3",
+    "posicao": 4500.26,
+    "proventos": 458.75,
+    "variacao": 2.75,
+    "variacaoReal": 125.07,
+    "total": 575.82,
+    "justPrice": 51.26,
+    "myPrice": 35.55,
+    "yoc": 12.15
+  },
+  {
+    "imagem": "/logos/vale3.png",
+    "alt": "logo de vale3",
+    "nome": "VALE3",
+    "posicao": 6200.26,
+    "proventos": 812.75,
+    "variacao": 12.75,
+    "variacaoReal": 663.58,
+    "total": 1549.82,
+    "justPrice": 95.28,
+    "myPrice": 77.55,
+    "yoc": 10.15
+  },
+  {
+    "imagem": "/logos/petr4.png",
+    "alt": "logo de petr4",
+    "nome": "PETR4",
+    "posicao": 3700.26,
+    "proventos": 258.75,
+    "variacao": 7.51,
+    "variacaoReal": 432.07,
+    "total": 692.82,
+    "justPrice": 78.26,
+    "myPrice": 39.85,
+    "yoc": 9.78
+  },
+  {
+    "imagem": "/logos/csmg3.png",
+    "alt": "logo de csmg3",
+    "nome": "CSMG3",
+    "posicao": 3700.26,
+    "proventos": 258.75,
+    "variacao": 7.51,
+    "variacaoReal": 432.07,
+    "total": 692.82,
+    "justPrice": 78.26,
+    "myPrice": 39.85,
+    "yoc": 9.78
+  },
+  {
+    "imagem": "/logos/cxse3.png",
+    "alt": "logo de cxse3",
+    "nome": "CXSE3",
+    "posicao": 3700.26,
+    "proventos": 258.75,
+    "variacao": 7.51,
+    "variacaoReal": 432.07,
+    "total": 692.82,
+    "justPrice": 78.26,
+    "myPrice": 39.85,
+    "yoc": 9.78
+  },
+  {
+    "imagem": "/logos/itub4.png",
+    "alt": "logo de itub4",
+    "nome": "ITUB4",
+    "posicao": 700.26,
+    "proventos": 258.75,
+    "variacao": 7.51,
+    "variacaoReal": 432.07,
+    "total": 692.82,
+    "justPrice": 78.26,
+    "myPrice": 39.85,
+    "yoc": 9.78
+  },
+  {
+    "imagem": "/logos/taee11.png",
+    "alt": "logo de taee11",
+    "nome": "TAEE11",
+    "posicao": 8520.12,
+    "proventos": 258.75,
+    "variacao": 7.51,
+    "variacaoReal": 432.07,
+    "total": 692.82,
+    "justPrice": 78.26,
+    "myPrice": 39.85,
+    "yoc": 9.78
+  }
+]

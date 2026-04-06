@@ -1,0 +1,3 @@
+- estilizar melhor minha <Table/>.
+- criar o context-hook para persistir no navegador.
+- tela de login.
